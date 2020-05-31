@@ -8,3 +8,6 @@ Like the barn, the Butcher is a multi-function building. A job-type must first b
 
 ## Unlocked at
 5 commoners
+
+## Job
+1 type of livestock -> 1 type of raw meat + 1 tallow
